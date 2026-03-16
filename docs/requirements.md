@@ -73,4 +73,4 @@ A Pacman-style game where a black cat with a red ribbon chases mice through a ma
 
 3. Save System
    - High score persistence
-   - Level progress tracking 
+   - Level progress tracking

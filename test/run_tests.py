@@ -1,5 +1,10 @@
 import unittest
 import sys
+import os
+
+# Ensure project root is on path when running from test/
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from test_game import TestCatPacman
 
 def run_tests():
@@ -45,4 +50,4 @@ def run_tests():
     return 0 if result.wasSuccessful() else 1
 
 if __name__ == "__main__":
-    sys.exit(run_tests()) 
+    sys.exit(run_tests())

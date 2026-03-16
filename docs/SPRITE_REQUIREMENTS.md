@@ -40,4 +40,4 @@ sprites/
 2. Sprites should be crisp and clear at their intended size
 3. Sprites should be visible against both light and dark backgrounds
 4. Power-up states should be clearly distinguishable
-5. Animation frames should be smooth and consistent 
+5. Animation frames should be smooth and consistent
