@@ -38,6 +38,12 @@ No sound files are included by default—game runs without them. Add your own if
 
 ---
 
+## 📸 Screenshot
+
+![Catman concept](catman_concept.png)
+
+---
+
 ## License
 
 Use it, change it, break it, make it weirder. 🎉 Have fun.
