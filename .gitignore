@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment / secrets / temp
+.env
+.env.local
+*.log
+*.tmp
+
+# IDE / editor
+.idea/
+.vscode/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Optional: uncomment if you add large sound files you don't want in git
+# sounds/*.wav
+# *.wav
+# *.ogg
